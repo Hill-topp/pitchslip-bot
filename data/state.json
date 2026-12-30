@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "version": "3.0",
+    "last_run_utc": null,
+    "api_calls_today": 0,
+    "api_calls_date": null
+  },
+  "slips": {},
+  "history": [],
+  "cache": {
+    "fixtures_date": null,
+    "fixtures": []
+  }
+}
