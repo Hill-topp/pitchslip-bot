@@ -1,14 +1,305 @@
 {
   "meta": {
     "version": "3.0",
-    "last_run_utc": null,
-    "api_calls_today": 0,
-    "api_calls_date": null
+    "last_run_utc": "2026-12-30T23:16:18.112197+00:00",
+    "api_calls_today": 1,
+    "api_calls_date": "2026-12-30"
   },
-  "slips": {},
+  "slips": {
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "status": "standby",
+      "safe_anchor": null,
+      "daily_200": null,
+      "candidates": [
+        {
+          "fixture_id": 1643051,
+          "date": "2026-12-30T12:55:00+00:00",
+          "status": "FT",
+          "league_id": 301,
+          "league": "UAE Pro League",
+          "gender": "Men",
+          "home": "Shabab Al Ahli Dubai",
+          "away": "Al-Ittihad Kalba"
+        },
+        {
+          "fixture_id": 1643052,
+          "date": "2026-12-30T12:55:00+00:00",
+          "status": "FT",
+          "league_id": 301,
+          "league": "UAE Pro League",
+          "gender": "Men",
+          "home": "Al Wahda FC",
+          "away": "Hatta SC"
+        },
+        {
+          "fixture_id": 1643053,
+          "date": "2026-12-30T15:45:00+00:00",
+          "status": "FT",
+          "league_id": 301,
+          "league": "UAE Pro League",
+          "gender": "Men",
+          "home": "Al-Jazira",
+          "away": "Baniyas SC"
+        },
+        {
+          "fixture_id": 1557538,
+          "date": "2026-12-30T19:30:00+00:00",
+          "status": "FT",
+          "league_id": 39,
+          "league": "Premier League",
+          "gender": "Men",
+          "home": "Coventry",
+          "away": "Brentford"
+        },
+        {
+          "fixture_id": 1557539,
+          "date": "2026-12-30T19:30:00+00:00",
+          "status": "FT",
+          "league_id": 39,
+          "league": "Premier League",
+          "gender": "Men",
+          "home": "Crystal Palace",
+          "away": "Bournemouth"
+        },
+        {
+          "fixture_id": 1557541,
+          "date": "2026-12-30T19:30:00+00:00",
+          "status": "FT",
+          "league_id": 39,
+          "league": "Premier League",
+          "gender": "Men",
+          "home": "Fulham",
+          "away": "Arsenal"
+        },
+        {
+          "fixture_id": 1557544,
+          "date": "2026-12-30T19:30:00+00:00",
+          "status": "FT",
+          "league_id": 39,
+          "league": "Premier League",
+          "gender": "Men",
+          "home": "Manchester United",
+          "away": "Sunderland"
+        },
+        {
+          "fixture_id": 1557545,
+          "date": "2026-12-30T19:30:00+00:00",
+          "status": "FT",
+          "league_id": 39,
+          "league": "Premier League",
+          "gender": "Men",
+          "home": "Newcastle",
+          "away": "Nottingham Forest"
+        },
+        {
+          "fixture_id": 1556748,
+          "date": "2026-12-30T19:45:00+00:00",
+          "status": "FT",
+          "league_id": 179,
+          "league": "Scottish Premiership",
+          "gender": "Men",
+          "home": "Aberdeen",
+          "away": "Motherwell"
+        },
+        {
+          "fixture_id": 1556749,
+          "date": "2026-12-30T19:45:00+00:00",
+          "status": "FT",
+          "league_id": 179,
+          "league": "Scottish Premiership",
+          "gender": "Men",
+          "home": "Dundee Utd",
+          "away": "Celtic"
+        },
+        {
+          "fixture_id": 1556750,
+          "date": "2026-12-30T19:45:00+00:00",
+          "status": "FT",
+          "league_id": 179,
+          "league": "Scottish Premiership",
+          "gender": "Men",
+          "home": "Hibernian",
+          "away": "ST Mirren"
+        },
+        {
+          "fixture_id": 1556751,
+          "date": "2026-12-30T19:45:00+00:00",
+          "status": "FT",
+          "league_id": 179,
+          "league": "Scottish Premiership",
+          "gender": "Men",
+          "home": "Kilmarnock",
+          "away": "Falkirk"
+        }
+      ],
+      "note": "Checked whitelisted leagues; awaiting odds window."
+    }
+  },
   "history": [],
   "cache": {
-    "fixtures_date": null,
-    "fixtures": []
+    "fixtures_date": "2026-12-30",
+    "fixtures": [
+      {
+        "fixture_id": 1643051,
+        "date": "2026-12-30T12:55:00+00:00",
+        "status": "FT",
+        "league_id": 301,
+        "league": "UAE Pro League",
+        "gender": "Men",
+        "home": "Shabab Al Ahli Dubai",
+        "away": "Al-Ittihad Kalba"
+      },
+      {
+        "fixture_id": 1643052,
+        "date": "2026-12-30T12:55:00+00:00",
+        "status": "FT",
+        "league_id": 301,
+        "league": "UAE Pro League",
+        "gender": "Men",
+        "home": "Al Wahda FC",
+        "away": "Hatta SC"
+      },
+      {
+        "fixture_id": 1643053,
+        "date": "2026-12-30T15:45:00+00:00",
+        "status": "FT",
+        "league_id": 301,
+        "league": "UAE Pro League",
+        "gender": "Men",
+        "home": "Al-Jazira",
+        "away": "Baniyas SC"
+      },
+      {
+        "fixture_id": 1557538,
+        "date": "2026-12-30T19:30:00+00:00",
+        "status": "FT",
+        "league_id": 39,
+        "league": "Premier League",
+        "gender": "Men",
+        "home": "Coventry",
+        "away": "Brentford"
+      },
+      {
+        "fixture_id": 1557539,
+        "date": "2026-12-30T19:30:00+00:00",
+        "status": "FT",
+        "league_id": 39,
+        "league": "Premier League",
+        "gender": "Men",
+        "home": "Crystal Palace",
+        "away": "Bournemouth"
+      },
+      {
+        "fixture_id": 1557541,
+        "date": "2026-12-30T19:30:00+00:00",
+        "status": "FT",
+        "league_id": 39,
+        "league": "Premier League",
+        "gender": "Men",
+        "home": "Fulham",
+        "away": "Arsenal"
+      },
+      {
+        "fixture_id": 1557544,
+        "date": "2026-12-30T19:30:00+00:00",
+        "status": "FT",
+        "league_id": 39,
+        "league": "Premier League",
+        "gender": "Men",
+        "home": "Manchester United",
+        "away": "Sunderland"
+      },
+      {
+        "fixture_id": 1557545,
+        "date": "2026-12-30T19:30:00+00:00",
+        "status": "FT",
+        "league_id": 39,
+        "league": "Premier League",
+        "gender": "Men",
+        "home": "Newcastle",
+        "away": "Nottingham Forest"
+      },
+      {
+        "fixture_id": 1556748,
+        "date": "2026-12-30T19:45:00+00:00",
+        "status": "FT",
+        "league_id": 179,
+        "league": "Scottish Premiership",
+        "gender": "Men",
+        "home": "Aberdeen",
+        "away": "Motherwell"
+      },
+      {
+        "fixture_id": 1556749,
+        "date": "2026-12-30T19:45:00+00:00",
+        "status": "FT",
+        "league_id": 179,
+        "league": "Scottish Premiership",
+        "gender": "Men",
+        "home": "Dundee Utd",
+        "away": "Celtic"
+      },
+      {
+        "fixture_id": 1556750,
+        "date": "2026-12-30T19:45:00+00:00",
+        "status": "FT",
+        "league_id": 179,
+        "league": "Scottish Premiership",
+        "gender": "Men",
+        "home": "Hibernian",
+        "away": "ST Mirren"
+      },
+      {
+        "fixture_id": 1556751,
+        "date": "2026-12-30T19:45:00+00:00",
+        "status": "FT",
+        "league_id": 179,
+        "league": "Scottish Premiership",
+        "gender": "Men",
+        "home": "Kilmarnock",
+        "away": "Falkirk"
+      },
+      {
+        "fixture_id": 1556752,
+        "date": "2026-12-30T19:45:00+00:00",
+        "status": "FT",
+        "league_id": 179,
+        "league": "Scottish Premiership",
+        "gender": "Men",
+        "home": "Rangers",
+        "away": "Dundee"
+      },
+      {
+        "fixture_id": 1556753,
+        "date": "2026-12-30T19:45:00+00:00",
+        "status": "FT",
+        "league_id": 179,
+        "league": "Scottish Premiership",
+        "gender": "Men",
+        "home": "ST Johnstone",
+        "away": "Heart Of Midlothian"
+      },
+      {
+        "fixture_id": 1557537,
+        "date": "2026-12-30T20:15:00+00:00",
+        "status": "FT",
+        "league_id": 39,
+        "league": "Premier League",
+        "gender": "Men",
+        "home": "Aston Villa",
+        "away": "Liverpool"
+      },
+      {
+        "fixture_id": 1557543,
+        "date": "2026-12-30T20:15:00+00:00",
+        "status": "FT",
+        "league_id": 39,
+        "league": "Premier League",
+        "gender": "Men",
+        "home": "Ipswich",
+        "away": "Chelsea"
+      }
+    ]
   }
 }
