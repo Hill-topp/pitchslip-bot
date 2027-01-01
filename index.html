@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PitchSlip — Live Bot Dashboard</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a27;
+      --surface-2: #1a2333;
+      --border: #243045;
+      --text: #eef2f7;
+      --muted: #8fa0ba;
+      --accent: #22c55e;
+      --accent-soft: rgba(34, 197, 94, 0.14);
+      --warn: #f59e0b;
+      --danger: #ef4444;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #162238 0%, var(--bg) 45%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 24px 16px 48px;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+      color: #071018;
+    }
+
+    h1 { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; }
+    .subtitle { font-size: 0.85rem; color: var(--muted); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(34, 197, 94, 0.3);
+    }
+
+    .status-pill.error {
+      background: rgba(239, 68, 68, 0.14);
+      color: var(--danger);
+      border-color: rgba(239, 68, 68, 0.35);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      box-shadow: 0 0 8px currentColor;
+    }
+
+    button {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    button:hover {
+      background: #222e44;
+      border-color: #3a4c6b;
+    }
+
+    button:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .card-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .card-value {
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .card-meta {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .meter {
+      margin-top: 10px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+
+    .meter-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      border-radius: 999px;
+      transition: width 0.35s ease, background 0.25s ease;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    .list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .item {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .empty {
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 10px 0;
+    }
+
+    pre {
+      background: #0a0e16;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      overflow-x: auto;
+      font-size: 0.8rem;
+      color: #c9d6ea;
+      max-height: 360px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 26px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    footer a { color: #60a5fa; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PS</div>
+        <div>
+          <h1>PitchSlip Dashboard</h1>
+          <div class="subtitle">Live monitor for Hill-topp/pitchslip-bot</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div id="statusPill" class="status-pill">
+          <span class="dot"></span>
+          <span id="statusText">Connecting…</span>
+        </div>
+        <button id="refreshBtn" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-label">API Calls Today</div>
+        <div id="apiCallsValue" class="card-value">— / 85</div>
+        <div class="meter"><div id="apiMeter" class="meter-fill"></div></div>
+        <div id="apiCallsMeta" class="card-meta">Waiting for state.json</div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Last Worker Run</div>
+        <div id="lastRunValue" class="card-value" style="font-size:1.15rem;">—</div>
+        <div id="lastRunMeta" class="card-meta">UTC timestamp from state.json</div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Tracked Day</div>
+        <div id="dateValue" class="card-value">—</div>
+        <div id="dateMeta" class="card-meta">Auto-updated by worker.py</div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Fixtures / Alerts</div>
+        <div id="itemsCountValue" class="card-value">0</div>
+        <div id="itemsCountMeta" class="card-meta">Items currently in state.json</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div class="section-title">Sent Alerts / Active Picks</div>
+        <span id="picksBadge" class="badge">0 items</span>
+      </div>
+      <div id="picksContainer" class="list">
+        <div class="empty">Loading live data from GitHub…</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div class="section-title">Raw state.json</div>
+        <span id="updatedBadge" class="badge">Auto-refresh: 60s</span>
+      </div>
+      <pre id="rawJson">Loading…</pre>
+    </div>
+
+    <footer>
+      Source: <a href="https://raw.githubusercontent.com/Hill-topp/pitchslip-bot/main/data/state.json" target="_blank" rel="noopener">raw.githubusercontent.com/Hill-topp/pitchslip-bot/main/data/state.json</a>
+    </footer>
+  </div>
+
+  <script>
+    const STATE_URL = "https://raw.githubusercontent.com/Hill-topp/pitchslip-bot/main/data/state.json";
+    const DAILY_LIMIT = 85;
+
+    const statusPill = document.getElementById("statusPill");
+    const statusText = document.getElementById("statusText");
+    const refreshBtn = document.getElementById("refreshBtn");
+    const apiCallsValue = document.getElementById("apiCallsValue");
+    const apiCallsMeta = document.getElementById("apiCallsMeta");
+    const apiMeter = document.getElementById("apiMeter");
+    const lastRunValue = document.getElementById("lastRunValue");
+    const lastRunMeta = document.getElementById("lastRunMeta");
+    const dateValue = document.getElementById("dateValue");
+    const itemsCountValue = document.getElementById("itemsCountValue");
+    const picksBadge = document.getElementById("picksBadge");
+    const picksContainer = document.getElementById("picksContainer");
+    const rawJson = document.getElementById("rawJson");
+    const updatedBadge = document.getElementById("updatedBadge");
+
+    function formatUtc(iso) {
+      if (!iso) return "Not yet run";
+      const d = new Date(iso);
+      if (isNaN(d.getTime())) return String(iso);
+      return d.toLocaleString(undefined, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      });
+    }
+
+    function extractEntries(state) {
+      const candidates = [
+        state.picks,
+        state.slips,
+        state.fixtures,
+        state.alerts,
+        state.sent_alerts,
+        state.sent_fixtures
+      ];
+      for (const c of candidates) {
+        if (Array.isArray(c) && c.length > 0) return c;
+      }
+      return [];
+    }
+
+    function renderEntries(entries) {
+      picksContainer.innerHTML = "";
+      if (!entries.length) {
+        picksContainer.innerHTML = `<div class="empty">No active picks or fixtures listed in state.json yet. When your bot logs picks, they'll appear here automatically.</div>`;
+        picksBadge.textContent = "0 items";
+        itemsCountValue.textContent = "0";
+        return;
+      }
+
+      picksBadge.textContent = `${entries.length} ${entries.length === 1 ? "item" : "items"}`;
+      itemsCountValue.textContent = String(entries.length);
+
+      entries.forEach((entry) => {
+        const div = document.createElement("div");
+        div.className = "item";
+        if (typeof entry === "string" || typeof entry === "number") {
+          div.innerHTML = `<span>${String(entry)}</span><span class="badge">logged</span>`;
+        } else {
+          const title = entry.match || entry.fixture || entry.title || entry.teams || entry.id || "Logged Item";
+          const detail = entry.pick || entry.prediction || entry.league || entry.status || "";
+          div.innerHTML = `<strong>${title}</strong>${detail ? `<span class="badge">${detail}</span>` : ""}`;
+        }
+        picksContainer.appendChild(div);
+      });
+    }
+
+    async function loadState() {
+      refreshBtn.disabled = true;
+      try {
+        const res = await fetch(`${STATE_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const state = await res.json();
+
+        const calls = Number(state.api_calls_today ?? 0);
+        const pct = Math.min(100, Math.round((calls / DAILY_LIMIT) * 100));
+        apiCallsValue.textContent = `${calls} / ${DAILY_LIMIT}`;
+        apiCallsMeta.textContent = `${pct}% of daily budget used (${Math.max(0, DAILY_LIMIT - calls)} remaining)`;
+        apiMeter.style.width = `${pct}%`;
+        apiMeter.style.background = pct >= 90 ? "var(--danger)" : pct >= 70 ? "var(--warn)" : "var(--accent)";
+
+        lastRunValue.textContent = formatUtc(state.last_run_utc);
+        lastRunMeta.textContent = state.last_run_utc ? `Raw UTC: ${state.last_run_utc}` : "Waiting for first run";
+
+        dateValue.textContent = state.date || state.last_date || state.today || "—";
+
+        renderEntries(extractEntries(state));
+        rawJson.textContent = JSON.stringify(state, null, 2);
+
+        statusPill.classList.remove("error");
+        statusText.textContent = "Live";
+        updatedBadge.textContent = `Checked ${new Date().toLocaleTimeString()} · Auto 60s`;
+      } catch (err) {
+        statusPill.classList.add("error");
+        statusText.textContent = "Fetch Error";
+        rawJson.textContent = `Failed to load state.json: ${err.message}`;
+      } finally {
+        refreshBtn.disabled = false;
+      }
+    }
+
+    refreshBtn.addEventListener("click", loadState);
+    loadState();
+    setInterval(loadState, 60000);
+  </script>
+</body>
+</html>
