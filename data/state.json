@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "3.0",
-    "last_run_utc": "2026-12-31T20:20:13.958258+00:00",
-    "api_calls_today": 3,
-    "api_calls_date": "2026-12-31"
+    "last_run_utc": "2027-01-01T01:29:40.671340+00:00",
+    "api_calls_today": 1,
+    "api_calls_date": "2027-01-01"
   },
   "slips": {
     "2026-12-30": {
@@ -142,11 +142,271 @@
       "daily_200": null,
       "candidates": [],
       "note": "No whitelisted fixtures today."
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "status": "standby",
+      "safe_anchor": null,
+      "daily_200": null,
+      "candidates": [
+        {
+          "fixture_id": 1563376,
+          "date": "2027-01-01T12:30:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Millwall",
+          "away": "Wolves"
+        },
+        {
+          "fixture_id": 1563371,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Birmingham",
+          "away": "Portsmouth"
+        },
+        {
+          "fixture_id": 1563372,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Bristol City",
+          "away": "West Ham"
+        },
+        {
+          "fixture_id": 1563374,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Derby",
+          "away": "Blackburn"
+        },
+        {
+          "fixture_id": 1563375,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Middlesbrough",
+          "away": "Preston"
+        },
+        {
+          "fixture_id": 1563377,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Norwich",
+          "away": "Lincoln"
+        },
+        {
+          "fixture_id": 1563378,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Southampton",
+          "away": "Cardiff"
+        },
+        {
+          "fixture_id": 1563379,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Swansea",
+          "away": "Charlton"
+        },
+        {
+          "fixture_id": 1563380,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Watford",
+          "away": "QPR"
+        },
+        {
+          "fixture_id": 1563381,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "West Brom",
+          "away": "Stoke City"
+        },
+        {
+          "fixture_id": 1563382,
+          "date": "2027-01-01T15:00:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Wrexham",
+          "away": "Bolton"
+        },
+        {
+          "fixture_id": 1563373,
+          "date": "2027-01-01T17:30:00+00:00",
+          "status": "NS",
+          "league_id": 40,
+          "league": "Championship",
+          "gender": "Men",
+          "home": "Burnley",
+          "away": "Sheffield Utd"
+        }
+      ],
+      "note": "Checked whitelisted leagues; awaiting odds window."
     }
   },
   "history": [],
   "cache": {
-    "fixtures_date": "2026-12-31",
-    "fixtures": []
+    "fixtures_date": "2027-01-01",
+    "fixtures": [
+      {
+        "fixture_id": 1563376,
+        "date": "2027-01-01T12:30:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Millwall",
+        "away": "Wolves"
+      },
+      {
+        "fixture_id": 1563371,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Birmingham",
+        "away": "Portsmouth"
+      },
+      {
+        "fixture_id": 1563372,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Bristol City",
+        "away": "West Ham"
+      },
+      {
+        "fixture_id": 1563374,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Derby",
+        "away": "Blackburn"
+      },
+      {
+        "fixture_id": 1563375,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Middlesbrough",
+        "away": "Preston"
+      },
+      {
+        "fixture_id": 1563377,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Norwich",
+        "away": "Lincoln"
+      },
+      {
+        "fixture_id": 1563378,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Southampton",
+        "away": "Cardiff"
+      },
+      {
+        "fixture_id": 1563379,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Swansea",
+        "away": "Charlton"
+      },
+      {
+        "fixture_id": 1563380,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Watford",
+        "away": "QPR"
+      },
+      {
+        "fixture_id": 1563381,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "West Brom",
+        "away": "Stoke City"
+      },
+      {
+        "fixture_id": 1563382,
+        "date": "2027-01-01T15:00:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Wrexham",
+        "away": "Bolton"
+      },
+      {
+        "fixture_id": 1563373,
+        "date": "2027-01-01T17:30:00+00:00",
+        "status": "NS",
+        "league_id": 40,
+        "league": "Championship",
+        "gender": "Men",
+        "home": "Burnley",
+        "away": "Sheffield Utd"
+      },
+      {
+        "fixture_id": 1557552,
+        "date": "2027-01-01T20:00:00+00:00",
+        "status": "NS",
+        "league_id": 39,
+        "league": "Premier League",
+        "gender": "Men",
+        "home": "Leeds",
+        "away": "Everton"
+      }
+    ]
   }
 }
